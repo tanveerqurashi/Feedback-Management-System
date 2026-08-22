@@ -1,0 +1,33 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Frontend
+feedback-management-frontend/node_modules/
+feedback-management-frontend/dist/
+feedback-management-frontend/build/
+feedback-management-frontend/.next/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Spring Boot / Maven
+backend/**/target/
+
+# Spring configuration containing secrets
+backend/**/application.properties
+backend/**/application-local.properties
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
